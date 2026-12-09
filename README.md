@@ -1,6 +1,6 @@
 # Master Blender Skill
 
-A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 56 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
+A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 57 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
 
 The method in one line: **agree on a picture first, build to that picture, prove it with one frame, then render.**
 
@@ -9,7 +9,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 ## What it can build
 
-56 styles in 12 families. On first use the skill prints all of them and asks which you want.
+57 styles in 13 families. On first use the skill prints all of them and asks which you want.
 
 | Family | Styles | Examples |
 |---|---|---|
@@ -25,6 +25,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 | Full story studio | 1 | Ricks Clips Studio |
 | Painted looks | 1 | Gouache Studio |
 | Retro game looks | 1 | PS2 Game Look |
+| Real footage looks | 1 | Body-cam Realism |
 
 <details>
 <summary><b>Show every style</b></summary>
@@ -157,6 +158,13 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 </details>
 
+<details>
+<summary><b>Real footage looks</b> (1)</summary>
+
+57. Body-cam Realism: A believable dark worn interior (hall, basement, warehouse) with a hero object, filmed like the game Bodycam: chest-height wide lens, walking bob, torch and floodlights in haze, layered debris, then a grain, muted-colour and glare camera finish (portrait reels)
+
+</details>
+
 </details>
 
 ## Painted looks
@@ -166,6 +174,10 @@ Gouache Studio repaints a Blender scene as a wet-brush still with a half-built w
 | Pocket watch | Mannequin | Rocket |
 |---|---|---|
 | ![Pocket watch cover](skills/master-blender-skill/assets/gouache-studio/examples/watch.jpg) | ![Mannequin cover](skills/master-blender-skill/assets/gouache-studio/examples/mannequin.jpg) | ![Rocket cover](skills/master-blender-skill/assets/gouache-studio/examples/rocket.jpg) |
+
+## Real footage looks
+
+Style 57, Body-cam Realism, is its own skill so it can go deep: [zappurenfuro/blender-film-director](https://github.com/zappurenfuro/blender-film-director). Pick it from the menu and this skill hands the brief over, offering the install if it is missing.
 
 ## Install
 
@@ -202,7 +214,7 @@ skills/master-blender-skill/
 ├── scripts/first_run.py     remembers that the style menu was shown
 ├── references/
 │   ├── styles.md            the full style menu
-│   ├── shots/               8 recipe files, one per shot family
+│   ├── shots/               one recipe file per shot family (Body-cam Realism hands off to the blender-film-director skill)
 │   ├── workflows/           9 story and explainer workflows
 │   ├── build-manual.md      scene setup and the technical fixes
 │   ├── technique-handbook.md
