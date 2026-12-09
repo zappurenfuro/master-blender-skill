@@ -92,7 +92,7 @@ Read the matching recipe file before writing the brief. Each recipe holds the pr
 | **Minecraft 3D Blender story Shorts** ($0 Claude × Blender) | `references/workflows/minecraft-3d-blender.md` |
 | **Viral full-code animations** (Kurzgesagt, The Infographics Show, Stickman, Map Explainers) | `references/workflows/kurzgesagt.md`, `references/workflows/infographics-show.md`, `references/workflows/stickman.md`, or `references/workflows/map-explainers.md` |
 
-Gouache Studio is a still, and PS2 Game Look is a low-resolution EEVEE look: skip the 4K, Cycles and very-low-grain rules for them and follow their own steps. Body-cam Realism is handed to the separate `blender-film-director` skill (see its recipe file, which says how to check for it and offer the install): do not build it with this skill's 4K and very-low-grain rules.
+Gouache Studio is a still, and PS2 Game Look is a low-resolution EEVEE look: skip the 4K, Cycles and very-low-grain rules for them and follow their own steps. Body-cam Realism is handed to the separate `blender-bodycam-realism` skill (see its recipe file, which says how to check for it and offer the install): do not build it with this skill's 4K and very-low-grain rules.
 
 The first four files are the original library: prompts that were rendered and fixed until they worked. The last four are the extended library: prompts written to the same method to cover more kinds of shot, not yet rendered. Use both the same way, but with an extended recipe expect one more round of fixes at the test frame, and tell the user when a recipe is untested if they ask how sure the result is.
 

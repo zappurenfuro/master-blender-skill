@@ -177,7 +177,7 @@ Gouache Studio repaints a Blender scene as a wet-brush still with a half-built w
 
 ## Real footage looks
 
-Style 57, Body-cam Realism, is its own skill so it can go deep: [zappurenfuro/blender-film-director](https://github.com/zappurenfuro/blender-film-director). Pick it from the menu and this skill hands the brief over, offering the install if it is missing.
+Style 57, Body-cam Realism, is its own skill so it can go deep: [zappurenfuro/blender-bodycam-realism](https://github.com/zappurenfuro/blender-bodycam-realism). Pick it from the menu and this skill hands the brief over, offering the install if it is missing.
 
 ## Install
 
@@ -214,7 +214,7 @@ skills/master-blender-skill/
 ├── scripts/first_run.py     remembers that the style menu was shown
 ├── references/
 │   ├── styles.md            the full style menu
-│   ├── shots/               one recipe file per shot family (Body-cam Realism hands off to the blender-film-director skill)
+│   ├── shots/               one recipe file per shot family (Body-cam Realism hands off to the blender-bodycam-realism skill)
 │   ├── workflows/           9 story and explainer workflows
 │   ├── build-manual.md      scene setup and the technical fixes
 │   ├── technique-handbook.md
