@@ -1,6 +1,6 @@
 # Master Blender Skill
 
-A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 55 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
+A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 56 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
 
 The method in one line: **agree on a picture first, build to that picture, prove it with one frame, then render.**
 
@@ -9,7 +9,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 ## What it can build
 
-55 styles in 11 families. On first use the skill prints all of them and asks which you want.
+56 styles in 12 families. On first use the skill prints all of them and asks which you want.
 
 | Family | Styles | Examples |
 |---|---|---|
@@ -24,6 +24,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 | Story and explainer workflows | 9 | The Infographics Show look, Kurzgesagt look, Viral map explainers… |
 | Full story studio | 1 | Ricks Clips Studio |
 | Painted looks | 1 | Gouache Studio |
+| Retro game looks | 1 | PS2 Game Look |
 
 <details>
 <summary><b>Show every style</b></summary>
@@ -149,6 +150,13 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 </details>
 
+<details>
+<summary><b>Retro game looks</b> (1)</summary>
+
+56. PS2 Game Look: A classic PS2-era cutscene: low internal resolution, jagged edges, chunky low-poly people, one warm lamp with bloom, short fog, dithered colour and a pixel-font clock (reels, clips, stills)
+
+</details>
+
 </details>
 
 ## Painted looks
@@ -200,7 +208,8 @@ skills/master-blender-skill/
 │   ├── technique-handbook.md
 │   └── triage-guide.md      what to fix first when a still looks wrong
 ├── assets/ricks-clips-studio/   working Remotion studio, 20 characters, 3 sets
-└── assets/gouache-studio/       Blender pass renderer, palette-locked painter, checker, examples
+├── assets/gouache-studio/       Blender pass renderer, palette-locked painter, checker, examples
+└── assets/ps2-game-look/        PS2 look for any scene: Blender setup, GPU post, demo scene
 ```
 
 To add your own style, see [docs/ADDING-A-STYLE.md](docs/ADDING-A-STYLE.md).

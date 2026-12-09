@@ -79,4 +79,7 @@ Every style this skill can build. Print this whole list on first use.
 **Painted looks** (references/shots/gouache-studio.md)
 55. Gouache Studio: A hand-painted wet-brush still of one 3D object on a studio floor, locked palette, paper grain, one side left as a half-built wireframe (covers, thumbnails, posters)
 
-Total: 55 styles.
+**Retro game looks** (references/shots/ps2-game-look.md)
+56. PS2 Game Look: A classic PS2-era cutscene: low internal resolution, jagged edges, chunky low-poly people, one warm lamp with bloom, short fog, dithered colour and a pixel-font clock (reels, clips, stills)
+
+Total: 56 styles.
