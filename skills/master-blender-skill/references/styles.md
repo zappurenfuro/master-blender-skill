@@ -82,4 +82,7 @@ Every style this skill can build. Print this whole list on first use.
 **Retro game looks** (references/shots/ps2-game-look.md)
 56. PS2 Game Look: A classic PS2-era cutscene: low internal resolution, jagged edges, chunky low-poly people, one warm lamp with bloom, short fog, dithered colour and a pixel-font clock (reels, clips, stills)
 
-Total: 56 styles.
+**Real footage looks** (references/shots/bodycam-realism.md)
+57. Body-cam Realism: A believable dark worn interior (hall, basement, warehouse) with a hero object, filmed like the game Bodycam: chest-height wide lens, walking bob, torch and floodlights in haze, layered debris, then a grain, muted-colour and glare camera finish (portrait reels)
+
+Total: 57 styles.
