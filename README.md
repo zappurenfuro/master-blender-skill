@@ -1,6 +1,6 @@
 # Master Blender Skill
 
-A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 54 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
+A skill for Claude Code and other coding agents that turns a short idea into a finished, high-budget-looking animated shot or story short. It knows 55 styles, from labelled museum objects and glass globes to Kurzgesagt-style explainers and Roblox stories.
 
 The method in one line: **agree on a picture first, build to that picture, prove it with one frame, then render.**
 
@@ -9,7 +9,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 ## What it can build
 
-54 styles in 10 families. On first use the skill prints all of them and asks which you want.
+55 styles in 11 families. On first use the skill prints all of them and asks which you want.
 
 | Family | Styles | Examples |
 |---|---|---|
@@ -23,6 +23,7 @@ The method in one line: **agree on a picture first, build to that picture, prove
 | Worlds and metaphors | 7 | City at Night, Neural Network, DNA Helix… |
 | Story and explainer workflows | 9 | The Infographics Show look, Kurzgesagt look, Viral map explainers… |
 | Full story studio | 1 | Ricks Clips Studio |
+| Painted looks | 1 | Gouache Studio |
 
 <details>
 <summary><b>Show every style</b></summary>
@@ -141,7 +142,22 @@ The method in one line: **agree on a picture first, build to that picture, prove
 
 </details>
 
+<details>
+<summary><b>Painted looks</b> (1)</summary>
+
+55. Gouache Studio: A hand-painted wet-brush still of one 3D object on a studio floor, locked palette, paper grain, one side left as a half-built wireframe (covers, thumbnails, posters)
+
 </details>
+
+</details>
+
+## Painted looks
+
+Gouache Studio repaints a Blender scene as a wet-brush still with a half-built wireframe. Three options made with it:
+
+| Pocket watch | Mannequin | Rocket |
+|---|---|---|
+| ![Pocket watch cover](skills/master-blender-skill/assets/gouache-studio/examples/watch.jpg) | ![Mannequin cover](skills/master-blender-skill/assets/gouache-studio/examples/mannequin.jpg) | ![Rocket cover](skills/master-blender-skill/assets/gouache-studio/examples/rocket.jpg) |
 
 ## Install
 
@@ -183,5 +199,8 @@ skills/master-blender-skill/
 │   ├── build-manual.md      scene setup and the technical fixes
 │   ├── technique-handbook.md
 │   └── triage-guide.md      what to fix first when a still looks wrong
-└── assets/ricks-clips-studio/   working Remotion studio, 20 characters, 3 sets
+├── assets/ricks-clips-studio/   working Remotion studio, 20 characters, 3 sets
+└── assets/gouache-studio/       Blender pass renderer, palette-locked painter, checker, examples
 ```
+
+To add your own style, see [docs/ADDING-A-STYLE.md](docs/ADDING-A-STYLE.md).

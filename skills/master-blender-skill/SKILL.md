@@ -1,6 +1,6 @@
 ---
 name: master-blender-skill
-description: Builds 4K 3D animations, motion-graphic widgets, Ricks Clips 2.5D/3D story shorts, Roblox and Minecraft Blender stories, and viral full-code animations (Kurzgesagt, Infographics, Stickman, map explainers) using Blender MCP, Three.js or Remotion, and Claude. Use whenever the user types /master-blender-skill or asks for a 3D animation, a cinematic 4K shot, an x-ray, globe, map, chart or product shot, a UI widget, or a story short, even if they do not name a style. On first use it lists every style and asks which one to build. Do not use for editing existing footage, writing standalone scripts, one-off image generation, or ordinary chat.
+description: Builds 4K 3D animations, motion-graphic widgets, Ricks Clips 2.5D/3D story shorts, Roblox and Minecraft Blender stories, viral full-code animations (Kurzgesagt, Infographics, Stickman, map explainers), and hand-painted gouache cover stills using Blender MCP, Three.js or Remotion, and Claude. Use whenever the user types /master-blender-skill or asks for a 3D animation, a cinematic 4K shot, an x-ray, globe, map, chart or product shot, a UI widget, or a story short, even if they do not name a style. On first use it lists every style and asks which one to build. Do not use for editing existing footage, writing standalone scripts, one-off image generation, or ordinary chat.
 ---
 
 # Master Blender Skill
@@ -84,10 +84,13 @@ Read the matching recipe file before writing the brief. Each recipe holds the pr
 | A product hero shot, an exploded view, a logo reveal, moving type or a quote, a lower third or other overlay for footage, a phone screen | `references/shots/goods-and-marks.md` |
 | An old photo given depth, a newspaper headline, the user's footage on a period TV, a strategy or battle table, a flight over terrain | `references/shots/archive-and-era.md` |
 | A city at night, a network of glowing nodes, DNA or another science subject, a domino chain, stacks of money, a miniature room, a looping background | `references/shots/worlds-and-figures.md` |
+| A painted, brush-stroke still (cover, thumbnail, poster) of one 3D object, with a half-built wireframe side | `references/shots/gouache-studio.md` |
 | **Ricks Clips style** (2D white-head character inside 3D Blender/Three.js world, full Remotion studio with 20 characters, downtown/grocery sets, Lite/Full lighting) | `assets/ricks-clips-studio/STUDIO.md` + `references/workflows/ricks-clips-prompt.md` |
 | **Roblox 3D Blender stories** or **2D Roblox "What If"** animated Shorts ($0 Claude × Blender) | `references/workflows/roblox-3d-blender.md`, `references/workflows/roblox-1shot.md`, or `references/workflows/roblox-2d-what-if.md` |
 | **Minecraft 3D Blender story Shorts** ($0 Claude × Blender) | `references/workflows/minecraft-3d-blender.md` |
 | **Viral full-code animations** (Kurzgesagt, The Infographics Show, Stickman, Map Explainers) | `references/workflows/kurzgesagt.md`, `references/workflows/infographics-show.md`, `references/workflows/stickman.md`, or `references/workflows/map-explainers.md` |
+
+Gouache Studio is a still, not a shot: skip the 4K, Cycles and frame-count rules for it and follow its own steps.
 
 The first four files are the original library: prompts that were rendered and fixed until they worked. The last four are the extended library: prompts written to the same method to cover more kinds of shot, not yet rendered. Use both the same way, but with an extended recipe expect one more round of fixes at the test frame, and tell the user when a recipe is untested if they ask how sure the result is.
 

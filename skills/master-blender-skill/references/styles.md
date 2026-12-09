@@ -76,4 +76,7 @@ Every style this skill can build. Print this whole list on first use.
 **Full story studio** (assets/ricks-clips-studio/STUDIO.md)
 54. Ricks Clips Studio: 2D white-head characters in a 3D world, 20 characters, downtown, grocery and streetcar sets, Lite or Full light
 
-Total: 54 styles.
+**Painted looks** (references/shots/gouache-studio.md)
+55. Gouache Studio: A hand-painted wet-brush still of one 3D object on a studio floor, locked palette, paper grain, one side left as a half-built wireframe (covers, thumbnails, posters)
+
+Total: 55 styles.
